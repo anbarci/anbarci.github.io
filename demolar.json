@@ -131,7 +131,8 @@
      "ad": "Markasız güzellik ve menü",
      "tur": "13 tasarım",
      "url": "https://anbarci.github.io/demolar/",
-     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu qr menü karekod dijital menü restoran kafe yemek fiyat listesi"
+     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu qr menü karekod dijital menü restoran kafe yemek fiyat listesi",
+     "surum": 1
     }
    ]
   },
@@ -188,105 +189,106 @@
    "telefon": true,
    "ogeler": [
     {
-     "ad": "Hazer Menü",
+     "ad": "Demo Kafe · Panelli",
      "tur": "menü ve panel",
      "url": "https://anbarci.github.io/hazer-menu-demo/",
-     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi yönetim paneli hediye çarkı portakal kampüs"
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi yönetim paneli hediye çarkı",
+     "surum": 1
     },
     {
-     "ad": "Bakır Kepçe",
+     "ad": "Demo Lokanta",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/bakir-kepce/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-lokanta/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi esnaf lokantası tencere yemeği"
     },
     {
-     "ad": "Çamlıca Restaurant",
+     "ad": "Demo Restaurant",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/camlica-restaurant/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-restaurant/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi ızgara et kebap iskender"
     },
     {
-     "ad": "Çöp Şişçi Erol",
+     "ad": "Demo Çöp Şiş",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/copsisci-erol/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-cop-sis/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi çöp şiş köfte çorba kebap"
     },
     {
-     "ad": "İstanbul Makarnacısı",
+     "ad": "Demo Makarna",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/istanbul-makarnacisi/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-makarna/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi makarna"
     },
     {
-     "ad": "Kahve Dumanı",
+     "ad": "Demo Kahve",
      "tur": "3 tasarım",
-     "url": "https://anbarci.github.io/qr-menu-demolar/kahve-dumani/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-kahve/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi kahve cafe kahveci nargile"
     },
     {
-     "ad": "Lemar Bistro",
+     "ad": "Demo Bistro",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/lemar-bistro/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-bistro/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bistro bar canlı müzik"
     },
     {
-     "ad": "Lemar Bistro · Slayt",
+     "ad": "Demo Bistro · Slayt",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/lemar-bistro-slayt/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-bistro-slayt/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bistro bar canlı müzik"
     },
     {
-     "ad": "The Lobby",
+     "ad": "Demo Lounge",
      "tur": "4 tasarım",
-     "url": "https://anbarci.github.io/qr-menu-demolar/lobby/yonler.html",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-lounge/yonler.html",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi cafe nargile kahve"
     },
     {
-     "ad": "Nereye Döner",
+     "ad": "Demo Döner",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/nereye-doner/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-doner/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi dönerci dürüm iskender"
     },
     {
-     "ad": "Nereye Döner · 2",
+     "ad": "Demo Döner · 2",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/nereye-doner-2/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-doner-2/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi dönerci dürüm iskender"
     },
     {
-     "ad": "Noice Pub · Kara tahta",
+     "ad": "Demo Pub · Kara tahta",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/noice-pub/kara-tahta/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-pub/kara-tahta/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bar bira kokteyl pizza burger"
     },
     {
-     "ad": "Noice Pub · Komiks",
+     "ad": "Demo Pub · Komiks",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/noice-pub/komiks/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-pub/komiks/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bar bira kokteyl pizza burger"
     },
     {
-     "ad": "Noice Pub · Setlist",
+     "ad": "Demo Pub · Setlist",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/noice-pub/setlist/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-pub/setlist/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bar bira kokteyl pizza burger"
     },
     {
-     "ad": "Portakal",
+     "ad": "Demo Kafe",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/portakal/",
-     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi cafe kahve kampüs kahvaltı"
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-kafe/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi cafe kahve kahvaltı"
     },
     {
-     "ad": "Şirin Köşe",
+     "ad": "Demo Izgara",
      "tur": "3 tasarım",
-     "url": "https://anbarci.github.io/qr-menu-demolar/sirin-kose/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-izgara/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi ızgara döner kebap"
     },
     {
-     "ad": "Vera Makarna & Chicken",
+     "ad": "Demo Tavuk & Makarna",
      "tur": "",
-     "url": "https://anbarci.github.io/qr-menu-demolar/vera-makarna/",
+     "url": "https://anbarci.github.io/qr-menu-demolar/demo-tavuk-makarna/",
      "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi makarna tavuk burger mantı"
     }
    ]
