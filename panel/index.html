@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Panel | Demolar</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header><h1>Demolar</h1><p id="durum" role="status"></p><button type="button" id="vazgec" hidden>Vazgeç</button><button type="button" id="kaydet" class="dolu" hidden>Kaydet ve yayınla</button></header>
+<main>
+<form id="giris">
+<input type="text" name="username" autocomplete="username" value="demolar" hidden>
+<label for="anahtar">GitHub anahtarı</label>
+<input id="anahtar" type="password" autocomplete="current-password" required>
+<button class="dolu">Giriş</button>
+<a href="https://github.com/settings/personal-access-tokens/new?name=Demolar%20paneli&amp;description=anbarci.github.io%20paneli&amp;contents=write" target="_blank" rel="noopener">Anahtar oluştur</a>
+<small>Yalnız anbarci.github.io deposu · Contents: Read and write</small>
+</form>
+<div id="alan" hidden>
+<details><summary>Sayfa başlığı ve açıklaması</summary><div class="form">
+<label>Başlık<input id="baslik" maxlength="70"></label>
+<label>Google açıklaması<textarea id="aciklama" rows="3" maxlength="200"></textarea></label>
+</div></details>
+<div class="arac"><label class="gor" for="suz">Demo ara</label><input id="suz" type="search" placeholder="Demo ara"><button type="button" id="ekle">Demo ekle</button><button type="button" id="bolumekle">Bölüm ekle</button></div>
+<div id="liste"></div>
+</div>
+</main>
+<dialog id="pencere" aria-labelledby="pb"><form id="demo" class="form">
+<h2 id="pb">Demo</h2>
+<label id="secim">GitHub'daki yayınlar<select id="depo"></select></label>
+<label>Adres<input name="url" type="url" pattern="https://.+" required placeholder="https://"></label>
+<label>Ad<input name="ad" required maxlength="60"></label>
+<label>Tür<input name="tur" maxlength="40"></label>
+<label>Bölüm<select name="bolum"></select></label>
+<label>Arama kelimeleri<input name="etiket" maxlength="300"></label>
+<label class="kutu"><input type="checkbox" name="gizli">Gizle</label>
+<label class="kutu"><input type="checkbox" name="yenile">Ekran görüntüsünü yenile</label>
+<p id="hata" role="alert"></p>
+<div class="alt"><button type="button" id="sil" class="kirmizi">Sil</button><button type="button" id="kapat">İptal</button><button class="dolu">Tamam</button></div>
+</form></dialog>
+<script type="module" src="panel.js"></script>
+</body>
+</html>

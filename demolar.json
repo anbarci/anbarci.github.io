@@ -1,0 +1,294 @@
+{
+ "baslik": "Web sitesi ve QR menü tasarım örnekleri",
+ "aciklama": "Güzellik salonu, masaj salonu, restoran, kafe, çiçekçi, usta ve mağazalar için hazırlanmış web sitesi ve QR menü tasarımları. Hepsi telefonda ve bilgisayarda açılıp denenebilir.",
+ "bolumler": [
+  {
+   "ad": "Web siteleri",
+   "telefon": false,
+   "ogeler": [
+    {
+     "ad": "Akhan Tekstil",
+     "tur": "havlu, bornoz",
+     "url": "https://anbarci.github.io/akhan-tekstil-demo/",
+     "etiket": "tekstil ev tekstili otel toptan mağaza e-ticaret uyku seti"
+    },
+    {
+     "ad": "Ayhan Elektrik",
+     "tur": "elektrikçi",
+     "url": "https://anbarci.github.io/ayhan-elektrik-demo/",
+     "etiket": "elektrik usta arıza avize sigorta diafon tamir"
+    },
+    {
+     "ad": "Binna Home",
+     "tur": "yorgan",
+     "url": "https://anbarci.github.io/binna-home-demo/",
+     "etiket": "silikon yorgan ev tekstili yatak e-ticaret mağaza"
+    },
+    {
+     "ad": "Binna Home · Raf",
+     "tur": "yorgan",
+     "url": "https://anbarci.github.io/binna-home-raf-demo/",
+     "etiket": "silikon yorgan ev tekstili yatak e-ticaret mağaza"
+    },
+    {
+     "ad": "Denizli Çiçek Dükkanı",
+     "tur": "online çiçek siparişi",
+     "url": "https://anbarci.github.io/denizli-cicek-demo/",
+     "etiket": "çiçekçi buket orkide çelenk e-ticaret mağaza"
+    },
+    {
+     "ad": "Denizli Çiçek · Yelpaze",
+     "tur": "online çiçek siparişi",
+     "url": "https://anbarci.github.io/denizli-cicek-yelpaze-demo/",
+     "etiket": "çiçekçi buket orkide çelenk e-ticaret mağaza"
+    },
+    {
+     "ad": "dijimedan",
+     "tur": "dijital medya",
+     "url": "https://anbarci.github.io/dijimedan-demo/",
+     "etiket": "sosyal medya reklam ajans danışman kartvizit"
+    },
+    {
+     "ad": "Dijital Varoluş",
+     "tur": "Instagram eğitimi",
+     "url": "https://anbarci.github.io/dijital-varolus-demo/",
+     "etiket": "kurs sosyal medya reklam yapay zeka içerik ders"
+    },
+    {
+     "ad": "HD Geometri",
+     "tur": "online ders",
+     "url": "https://anbarci.github.io/hdgeometri-demo/",
+     "etiket": "öğretmen matematik kurs tyt ayt yks özel ders"
+    },
+    {
+     "ad": "Komşum Usta",
+     "tur": "ev tamiratı",
+     "url": "https://anbarci.github.io/komsum-usta-demo/",
+     "etiket": "tamirat tadilat montaj musluk mobilya boya usta"
+    },
+    {
+     "ad": "Kömürcüoğlu Mimarlık",
+     "tur": "hafif çelik ev",
+     "url": "https://anbarci.github.io/komurcuoglu-mimarlik-demo/",
+     "etiket": "mimar inşaat villa yapı prefabrik müteahhit"
+    },
+    {
+     "ad": "Pamukkale Havuz",
+     "tur": "havuz yapımı",
+     "url": "https://anbarci.github.io/pamukkale-havuz-demo/",
+     "etiket": "yüzme havuzu polyester betonarme inşaat bakım"
+    },
+    {
+     "ad": "Saygül Su Arıtma",
+     "tur": "su arıtma",
+     "url": "https://anbarci.github.io/saygul-su-demo/",
+     "etiket": "filtre kireç yumuşatma tesisat tavas"
+    },
+    {
+     "ad": "Tabldot 2.0",
+     "tur": "ev yemeği siparişi",
+     "url": "https://anbarci.github.io/tabldot-demo/",
+     "etiket": "yemek lokanta restoran catering online sipariş paket"
+    }
+   ]
+  },
+  {
+   "ad": "Güzellik",
+   "telefon": false,
+   "ogeler": [
+    {
+     "ad": "BellaWera Güzellik",
+     "tur": "10 tasarım",
+     "url": "https://anbarci.github.io/bellawera-guzellik-demo/",
+     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu"
+    },
+    {
+     "ad": "Esen Bayrakdaroğlu",
+     "tur": "lazer, cilt bakımı",
+     "url": "https://anbarci.github.io/esen-bayrakdaroglu-demo/",
+     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu zayıflama kirpik microblading"
+    },
+    {
+     "ad": "Esen Bayrakdaroğlu · Yönler",
+     "tur": "7 tasarım",
+     "url": "https://anbarci.github.io/esen-bayrakdaroglu-demo/yonler/",
+     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu"
+    },
+    {
+     "ad": "Eyyo Nails",
+     "tur": "tırnak stüdyosu",
+     "url": "https://anbarci.github.io/eyyo-nails-demo/",
+     "etiket": "güzellik protez tırnak kalıcı oje nail art manikür randevu"
+    },
+    {
+     "ad": "İsenlik Estetik & Güzellik",
+     "tur": "10 tasarım",
+     "url": "https://anbarci.github.io/isenlik-guzellik-demo/",
+     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu"
+    },
+    {
+     "ad": "Markasız güzellik ve menü",
+     "tur": "13 tasarım",
+     "url": "https://anbarci.github.io/demolar/",
+     "etiket": "güzellik salonu merkezi estetik kuaför lazer epilasyon cilt bakımı randevu qr menü karekod dijital menü restoran kafe yemek fiyat listesi"
+    }
+   ]
+  },
+  {
+   "ad": "Masaj salonu",
+   "telefon": false,
+   "ogeler": [
+    {
+     "ad": "Masaj salonu · Taş",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-a-tas/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    },
+    {
+     "ad": "Masaj salonu · Akşam",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-b-aksam/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    },
+    {
+     "ad": "Masaj salonu · Peştamal",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-c-pestamal/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    },
+    {
+     "ad": "Masaj salonu · Poster",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-d-poster/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    },
+    {
+     "ad": "Masaj salonu · Sessiz",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-e-sessiz/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    },
+    {
+     "ad": "Masaj salonu · Nefes",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-f-nefes/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    },
+    {
+     "ad": "Masaj salonu · Net",
+     "tur": "",
+     "url": "https://anbarci.github.io/masaj-salonu-g-net/",
+     "etiket": "masaj salonu spa wellness hamam aromaterapi randevu"
+    }
+   ]
+  },
+  {
+   "ad": "QR menüler",
+   "telefon": true,
+   "ogeler": [
+    {
+     "ad": "Hazer Menü",
+     "tur": "menü ve panel",
+     "url": "https://anbarci.github.io/hazer-menu-demo/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi yönetim paneli hediye çarkı portakal kampüs"
+    },
+    {
+     "ad": "Bakır Kepçe",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/bakir-kepce/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi esnaf lokantası tencere yemeği"
+    },
+    {
+     "ad": "Çamlıca Restaurant",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/camlica-restaurant/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi ızgara et kebap iskender"
+    },
+    {
+     "ad": "Çöp Şişçi Erol",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/copsisci-erol/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi çöp şiş köfte çorba kebap"
+    },
+    {
+     "ad": "İstanbul Makarnacısı",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/istanbul-makarnacisi/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi makarna"
+    },
+    {
+     "ad": "Kahve Dumanı",
+     "tur": "3 tasarım",
+     "url": "https://anbarci.github.io/qr-menu-demolar/kahve-dumani/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi kahve cafe kahveci nargile"
+    },
+    {
+     "ad": "Lemar Bistro",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/lemar-bistro/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bistro bar canlı müzik"
+    },
+    {
+     "ad": "Lemar Bistro · Slayt",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/lemar-bistro-slayt/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bistro bar canlı müzik"
+    },
+    {
+     "ad": "The Lobby",
+     "tur": "4 tasarım",
+     "url": "https://anbarci.github.io/qr-menu-demolar/lobby/yonler.html",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi cafe nargile kahve"
+    },
+    {
+     "ad": "Nereye Döner",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/nereye-doner/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi dönerci dürüm iskender"
+    },
+    {
+     "ad": "Nereye Döner · 2",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/nereye-doner-2/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi dönerci dürüm iskender"
+    },
+    {
+     "ad": "Noice Pub · Kara tahta",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/noice-pub/kara-tahta/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bar bira kokteyl pizza burger"
+    },
+    {
+     "ad": "Noice Pub · Komiks",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/noice-pub/komiks/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bar bira kokteyl pizza burger"
+    },
+    {
+     "ad": "Noice Pub · Setlist",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/noice-pub/setlist/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi bar bira kokteyl pizza burger"
+    },
+    {
+     "ad": "Portakal",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/portakal/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi cafe kahve kampüs kahvaltı"
+    },
+    {
+     "ad": "Şirin Köşe",
+     "tur": "3 tasarım",
+     "url": "https://anbarci.github.io/qr-menu-demolar/sirin-kose/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi ızgara döner kebap"
+    },
+    {
+     "ad": "Vera Makarna & Chicken",
+     "tur": "",
+     "url": "https://anbarci.github.io/qr-menu-demolar/vera-makarna/",
+     "etiket": "qr menü karekod dijital menü restoran kafe yemek fiyat listesi makarna tavuk burger mantı"
+    }
+   ]
+  }
+ ]
+}

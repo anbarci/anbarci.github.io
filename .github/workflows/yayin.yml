@@ -1,0 +1,28 @@
+name: Yayınla
+on:
+  push:
+    branches: [main]
+    paths: [demolar.json, '*.mjs', ara.js, sayfa.css, .github/workflows/yayin.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: yayin
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: npm ci
+      - run: npm test
+      - run: npm run yayin
+      - name: Kaydet
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          git add -A index.html sitemap.xml g
+          git diff --cached --quiet && exit 0
+          git -c user.name=yayin -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Sayfa güncellendi"
+          git pull -q --rebase && git push -q
+          gh api -X POST repos/${{ github.repository }}/pages/builds

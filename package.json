@@ -1,0 +1,6 @@
+{
+ "private": true,
+ "type": "module",
+ "scripts": {"test": "node test.mjs", "yayin": "node cek.mjs && node uret.mjs"},
+ "dependencies": {"playwright-core": "^1.50.0", "sharp": "^0.34.0"}
+}
